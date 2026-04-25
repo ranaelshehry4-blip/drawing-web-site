@@ -1,0 +1,78 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI';
+    background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+/* Topbar */
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    background: #222;
+    color: white;
+    padding: 10px;
+    flex-wrap: wrap;
+}
+
+/* Buttons */
+.tools button {
+    margin: 3px;
+    border: none;
+    padding: 6px 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.tools button:hover {
+    transform: scale(1.1);
+}
+
+/* Palette */
+.palette {
+    display: flex;
+    gap: 5px;
+    margin: 5px;
+}
+
+.color-box {
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    cursor: pointer;
+    border: 2px solid white;
+    transition: 0.2s;
+}
+
+.color-box:hover {
+    transform: scale(1.2);
+}
+
+/* Main */
+.main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 85vh;
+}
+
+/* Canvas */
+canvas {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+/* Status */
+.status-bar {
+    text-align: center;
+    padding: 6px;
+    background: #222;
+    color: white;
+}
+
+/* Dark */
+.dark {
+    background: #111;
+    color: white;
+}
